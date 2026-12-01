@@ -1,0 +1,24 @@
+{
+    "name": "Falmouth MA Tides Clock",
+    "short_name": "TidesClock",
+    "description": "Falmouth MA Tides Clock",
+    "start_url": "/falmouth-tides",
+    "scope": "/falmouth-tides/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#2196F3",
+    "icons": [
+        {
+            "src": "./icons/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "./icons/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+
+}
+
